@@ -1,4 +1,4 @@
-#  Traffic Light Controller – SystemVerilog Project
+# Smart Elevator Controller – SystemVerilog Project
 
 A fully designed and verified **Smart Elevator Controller** implemented using **SystemVerilog** RTL, with a **self-checking testbench**, **assertions**, and **functional coverage** to model real-world lift behavior.
 
@@ -95,6 +95,7 @@ vcs -sverilog elevator.sv elevator_tb.sv assertions.sv coverage.sv -o simv
 ##  Author
 **Gopika N**  
 Aspiring VLSI Verification Engineer 
+
 
 
 
